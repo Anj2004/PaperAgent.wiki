@@ -13,3 +13,6 @@ A partial class is used to split a class definition. Each partial class gets com
 Given below is a structure I think we'll be following along these days.
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/37446fc4-b29b-4c2a-b7d0-c24b277423ca" />
 
+### 18/4 - 
+Added the household and subscription models into the model folder
+
