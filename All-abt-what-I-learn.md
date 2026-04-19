@@ -2,6 +2,24 @@
 <img width="450" height="600" alt="image" src="https://github.com/user-attachments/assets/8899c70a-aeae-41a7-83bc-d9bcce912a67" />
 <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/5fc1a0fb-d0fe-44e5-ae23-11380af3df53" />
 
+**Household** is your master list of customers — one row per delivery address. IsActive lets you soft-delete a household without losing history.
+
+**Publication** holds your catalogue of papers and magazines. Frequency (Daily/Weekly/Monthly) and PricePerIssue drive the billing math. Type can distinguish newspapers from magazines.
+
+**Subscription** is the join between a household and a publication. Quantity handles households that take 2 copies of the same paper. StartDate/EndDate lets you track when they first subscribed and if they permanently stopped.
+
+**PauseRequest** stores vacation/absence periods per subscription. One subscription can have many pauses over time. The billing logic checks this table to subtract paused days.
+
+**PublicationCalendar** is a per-publication calendar of actual issue dates. This is important because Manorama may not print on certain public holidays — so you don't bill for days there was no issue to deliver.
+
+**DeliveryLog** is an optional daily log you can use to mark actual deliveries. Useful if you want to track missed deliveries that weren't due to a pause (e.g. the paper wasn't available that day).
+
+**Bill** is one bill per household per month. IsPaid gives you a quick payment status flag.
+
+**BillLineItem** breaks the bill down by subscription. It stores IssuesDelivered and IssuesPaused so the household can see exactly how the amount was calculated. PublicationName is stored as a string here so the bill stays readable even if a publication is later renamed.
+
+**PaymentRecord** handles the real world — some households pay in parts, or pay in advance. This lets you record multiple payments against one bill with a PaymentMode (cash, UPI, etc.).
+
 ### 09/04
 1. MauiProgram.cs acts like program.cs in .net. All services registered here. This is the entry point
 2. MainPage.xaml + MainPage.xaml is together called the code behind. This is the UI and related logic
