@@ -34,3 +34,13 @@ Given below is a structure I think we'll be following along these days.
 ### 18/4 - 
 Added the household and subscription models into the model folder
 
+### 01/5 -
+MauiProgram.cs ill db de oru singleton register cheythu. app.xaml.cs ill  databaseService constructor ayit kodkkumbo , DI vazhi nerthe create chytha singleton ingott pass avanam arunu. But sumhow, that led to this issue: 
+
+<img width="1012" height="100" alt="image" src="https://github.com/user-attachments/assets/510664b7-a8a9-4ff3-a2e1-41d100d5a3ab" />
+As we read in [reddit](https://www.reddit.com/r/dotnetMAUI/comments/17470kw/google_play_console_detects_java_bug_in_prelaunch/). 
+
+So on wrapping InitAsync inside Task.Run() — this runs it on a background thread — and then .Wait() tells the constructor to pause and wait for it to finish before continuing. So the app doesn't proceed until the database is fully ready.
+
+
+
