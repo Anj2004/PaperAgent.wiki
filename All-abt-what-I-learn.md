@@ -42,5 +42,11 @@ As we read in [reddit](https://www.reddit.com/r/dotnetMAUI/comments/17470kw/goog
 
 So on wrapping InitAsync inside Task.Run() — this runs it on a background thread — and then .Wait() tells the constructor to pause and wait for it to finish before continuing. So the app doesn't proceed until the database is fully ready.
 
+### 02/5
+
+Added an ObservableCollection inside the HouseholdPageViewModel . A normal List<T> doesn't notify the UI when you add or remove items. ObservableCollection<T> does — it fires a notification automatically and the UI refreshes instantly. Here T means the type of data we store inside the observable list. Here we store households. 
+
+ViewModel needs access to the database to load households. This means HouseholdsPageViewModel needs a DatabaseService injected into it.
+
 
 
