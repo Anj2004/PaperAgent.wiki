@@ -48,5 +48,9 @@ Added an ObservableCollection inside the HouseholdPageViewModel . A normal List<
 
 ViewModel needs access to the database to load households. This means HouseholdsPageViewModel needs a DatabaseService injected into it.
 
+### 04/5
+<img width="960" height="354" alt="image" src="https://github.com/user-attachments/assets/1d1b6722-7282-49f8-a5aa-f694857e59d6" />
+
+
 
 
