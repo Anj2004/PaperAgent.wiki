@@ -51,6 +51,9 @@ ViewModel needs access to the database to load households. This means Households
 ### 04/5
 <img width="960" height="354" alt="image" src="https://github.com/user-attachments/assets/1d1b6722-7282-49f8-a5aa-f694857e59d6" />
 
+### 05/5
+<img width="973" height="400" alt="image" src="https://github.com/user-attachments/assets/c3290f60-6730-4d32-8e8a-3d57561e184d" />
+
 
 
 
