@@ -54,6 +54,11 @@ ViewModel needs access to the database to load households. This means Households
 ### 05/5
 <img width="973" height="400" alt="image" src="https://github.com/user-attachments/assets/c3290f60-6730-4d32-8e8a-3d57561e184d" />
 
+### 06/5 
+Inside HouseholdsPage.xaml , 
+<img width="817" height="106" alt="image" src="https://github.com/user-attachments/assets/05df7094-0ce1-4eba-804b-c252417da68f" />
+
+
 
 
 
