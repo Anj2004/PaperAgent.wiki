@@ -58,6 +58,17 @@ ViewModel needs access to the database to load households. This means Households
 Inside HouseholdsPage.xaml , 
 <img width="817" height="106" alt="image" src="https://github.com/user-attachments/assets/05df7094-0ce1-4eba-804b-c252417da68f" />
 
+### 08/5
+This is prolly the realation between these files
+<img width="534" height="224" alt="image" src="https://github.com/user-attachments/assets/edef5519-a56f-4f00-b811-ca8061b5f28e" />
+
+Following are some related flows - which teaches the concepts: 
+<img width="431" height="251" alt="image" src="https://github.com/user-attachments/assets/c4e43e48-89a5-4aac-bbe6-d7b60379c4af" />
+<img width="407" height="227" alt="image" src="https://github.com/user-attachments/assets/fb2d7ae5-5476-4915-9afe-5ef31d2bd5b9" />
+<img width="417" height="295" alt="image" src="https://github.com/user-attachments/assets/70a5c7c0-1177-42b3-ad18-79291bfc252b" />
+
+
+
 
 
 
