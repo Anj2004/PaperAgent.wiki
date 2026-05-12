@@ -67,6 +67,16 @@ Following are some related flows - which teaches the concepts:
 <img width="407" height="227" alt="image" src="https://github.com/user-attachments/assets/fb2d7ae5-5476-4915-9afe-5ef31d2bd5b9" />
 <img width="417" height="295" alt="image" src="https://github.com/user-attachments/assets/70a5c7c0-1177-42b3-ad18-79291bfc252b" />
 
+### 12/05 -
+Learnt some new stuff niger. What we did is creating a form control for name and address, getting it and storing it in db. But this threw an error. Need to see. todays learning reference: 
+<img width="374" height="128" alt="image" src="https://github.com/user-attachments/assets/d5fe7c8c-39ed-4ea4-931d-18c115dc5d99" />
+
+<img width="381" height="269" alt="image" src="https://github.com/user-attachments/assets/25096ec0-c00d-438f-828b-83e66f28642e" />
+
+<img width="368" height="238" alt="image" src="https://github.com/user-attachments/assets/e3e8bf56-c080-4956-8fe3-93389676d4ce" />
+
+<img width="359" height="178" alt="image" src="https://github.com/user-attachments/assets/4056e678-d1ec-4236-b4ed-6532de13bdcf" />
+
 
 
 
