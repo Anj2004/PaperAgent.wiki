@@ -28,7 +28,7 @@
 ### 13/4 -
 A partial class is used to split a class definition. Each partial class gets combined when the code is combiled. 
 
-Given below is a structure I think we'll be following along these days.
+Given below is a structure I think we'll be following along these days.<br>
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/37446fc4-b29b-4c2a-b7d0-c24b277423ca" />
 
 ### 18/4 - 
@@ -55,27 +55,27 @@ ViewModel needs access to the database to load households. This means Households
 <img width="973" height="400" alt="image" src="https://github.com/user-attachments/assets/c3290f60-6730-4d32-8e8a-3d57561e184d" />
 
 ### 06/5 
-Inside HouseholdsPage.xaml , 
+Inside HouseholdsPage.xaml , <br>
 <img width="817" height="106" alt="image" src="https://github.com/user-attachments/assets/05df7094-0ce1-4eba-804b-c252417da68f" />
 
 ### 08/5
-This is prolly the realation between these files
+This is prolly the realation between these files <br>
 <img width="534" height="224" alt="image" src="https://github.com/user-attachments/assets/edef5519-a56f-4f00-b811-ca8061b5f28e" />
 
-Following are some related flows - which teaches the concepts: 
-<img width="431" height="251" alt="image" src="https://github.com/user-attachments/assets/c4e43e48-89a5-4aac-bbe6-d7b60379c4af" />
-<img width="407" height="227" alt="image" src="https://github.com/user-attachments/assets/fb2d7ae5-5476-4915-9afe-5ef31d2bd5b9" />
-<img width="417" height="295" alt="image" src="https://github.com/user-attachments/assets/70a5c7c0-1177-42b3-ad18-79291bfc252b" />
+Following are some related flows - which teaches the concepts: <br>
+<img width="431" height="251" alt="image" src="https://github.com/user-attachments/assets/c4e43e48-89a5-4aac-bbe6-d7b60379c4af" /><br>
+<img width="407" height="227" alt="image" src="https://github.com/user-attachments/assets/fb2d7ae5-5476-4915-9afe-5ef31d2bd5b9" /><br>
+<img width="417" height="295" alt="image" src="https://github.com/user-attachments/assets/70a5c7c0-1177-42b3-ad18-79291bfc252b" /><br>
 
 ### 12/05 -
-Learnt some new stuff niger. What we did is creating a form control for name and address, getting it and storing it in db. But this threw an error. Need to see. todays learning reference: 
-<img width="374" height="128" alt="image" src="https://github.com/user-attachments/assets/d5fe7c8c-39ed-4ea4-931d-18c115dc5d99" />
+Learnt some new stuff niger. What we did is creating a form control for name and address, getting it and storing it in db. But this threw an error. Need to see. todays learning reference: <br>
+<img width="374" height="128" alt="image" src="https://github.com/user-attachments/assets/d5fe7c8c-39ed-4ea4-931d-18c115dc5d99" /><br>
 
-<img width="381" height="269" alt="image" src="https://github.com/user-attachments/assets/25096ec0-c00d-438f-828b-83e66f28642e" />
+<img width="381" height="269" alt="image" src="https://github.com/user-attachments/assets/25096ec0-c00d-438f-828b-83e66f28642e" /><br>
 
-<img width="368" height="238" alt="image" src="https://github.com/user-attachments/assets/e3e8bf56-c080-4956-8fe3-93389676d4ce" />
+<img width="368" height="238" alt="image" src="https://github.com/user-attachments/assets/e3e8bf56-c080-4956-8fe3-93389676d4ce" /><br>
 
-<img width="359" height="178" alt="image" src="https://github.com/user-attachments/assets/4056e678-d1ec-4236-b4ed-6532de13bdcf" />
+<img width="359" height="178" alt="image" src="https://github.com/user-attachments/assets/4056e678-d1ec-4236-b4ed-6532de13bdcf" /><br>
 
 
 
