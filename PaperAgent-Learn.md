@@ -77,6 +77,19 @@ Learnt some new stuff niger. What we did is creating a form control for name and
 
 <img width="359" height="178" alt="image" src="https://github.com/user-attachments/assets/4056e678-d1ec-4236-b4ed-6532de13bdcf" /><br>
 
+### 13/05 -
+Was trying to add a new household. But on clicking the Add Household button. The error FORTIFY: pthread_mutex_lock called on a destroyed mutex I got. It is a threading issue. It means something is trying to update the UI from a background thread.<br>
+<img width="548" height="195" alt="image" src="https://github.com/user-attachments/assets/27b4f05a-6f58-43db-8137-053a03ff32e8" /><br>
+<img width="558" height="276" alt="image" src="https://github.com/user-attachments/assets/b12b9c87-e47a-486d-8012-b0e7ce3dc010" /><br>
+async/await moves us to a background thread. MainThread.BeginInvokeOnMainThread brings us back to main. 
+
+That didnt resolve. So added some exception handlers (for the case of _db being null and all). That also didn't help. Upon debugging, we saw NOT NULL constraint failed: Household.Phone
+Phone was an optional field — a household doesn't need to have it. So it shouldn't be [NotNull]. But as the db schema was already written, we had to uninstall the app (all db and data deleted) and then make the chng in code and then re-run the app. Got the o/p<br>
+<img width="235" height="347" alt="image" src="https://github.com/user-attachments/assets/f35944fb-08f4-44ae-bcf7-4802c50dbeaa" />
+
+
+
+
 
 
 
