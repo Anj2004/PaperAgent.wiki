@@ -86,8 +86,17 @@ async/await moves us to a background thread. MainThread.BeginInvokeOnMainThread 
 That didnt resolve. So added some exception handlers (for the case of _db being null and all). That also didn't help. Upon debugging, we saw NOT NULL constraint failed: Household.Phone
 Phone was an optional field — a household doesn't need to have it. So it shouldn't be [NotNull]. But as the db schema was already written, we had to uninstall the app (all db and data deleted) and then make the chng in code and then re-run the app. Got the o/p<br>
 <img width="235" height="347" alt="image" src="https://github.com/user-attachments/assets/f35944fb-08f4-44ae-bcf7-4802c50dbeaa" /><br>
+
 Some other thing I read: <br>
 <img width="476" height="53" alt="image" src="https://github.com/user-attachments/assets/ab9359e5-8d1f-4830-ba36-1f7cdc3bd0c1" />
+
+### 16/5
+Was confused about this code, added to move to house hold detail page on clicking on a household: <br>
+<img width="755" height="29" alt="image" src="https://github.com/user-attachments/assets/02167752-12f6-4e86-ac17-e7908d96074c" /><br>
+Our page is structured like this: <br>
+<img width="517" height="278" alt="image" src="https://github.com/user-attachments/assets/008e7e38-7c04-48e3-a065-e1c609cedfed" /><br>
+<img width="565" height="262" alt="image" src="https://github.com/user-attachments/assets/051f58ca-26ed-4390-9331-acb2e1449dc7" />
+
 
 
 
