@@ -97,6 +97,9 @@ Our page is structured like this: <br>
 <img width="517" height="278" alt="image" src="https://github.com/user-attachments/assets/008e7e38-7c04-48e3-a065-e1c609cedfed" /><br>
 <img width="565" height="262" alt="image" src="https://github.com/user-attachments/assets/051f58ca-26ed-4390-9331-acb2e1449dc7" />
 
+### 24/5
+When creating a binding context inside a content page(publication.xaml), we need to define that binding context in its correspinding xaml.cs file. Otherwise the button click wont work.
+
 
 
 
