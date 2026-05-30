@@ -100,6 +100,11 @@ Our page is structured like this: <br>
 ### 24/5
 When creating a binding context inside a content page(publication.xaml), we need to define that binding context in its correspinding xaml.cs file. Otherwise the button click wont work.
 
+### 30/05
+An instance of Data Transfer Object (DTO) inside the app in the form of helper class. A helper class exists purely to help the UI display data in the right shape. It's not stored in the database — it's built in memory by combining data from two tables.
+
+Subscription model only stores the publication id init. But if we need to show the list of subscriptions a household has subscribed to. showing just the id of manorama is useless. So we need the publication name as well. FOr this we do the DTO adjustment. 
+
 
 
 
