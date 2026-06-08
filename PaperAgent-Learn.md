@@ -105,11 +105,8 @@ An instance of Data Transfer Object (DTO) inside the app in the form of helper c
 
 Subscription model only stores the publication id init. But if we need to show the list of subscriptions a household has subscribed to. showing just the id of manorama is useless. So we need the publication name as well. FOr this we do the DTO adjustment. 
 
-
-
-
-
-
+### 08/06 -
+We have the billing logic ready now. Noticed that UI is not mobile friendly and doesnt enable scrolling. Need to work. We get a runtime exception upon tryin to generate the bill. 
 
 
 
