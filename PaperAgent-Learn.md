@@ -108,8 +108,13 @@ Subscription model only stores the publication id init. But if we need to show t
 ### 08/06 -
 We have the billing logic ready now. Noticed that UI is not mobile friendly and doesnt enable scrolling. Need to work. We get a runtime exception upon tryin to generate the bill. This prolly because we forgot to create the billing page. 
 
+### 19/06- 
+This run time error was bcos of mistake in date format: 
 
-
+GenerateBillAsync failed: Year, Month, and Day parameters describe an un-representable DateTime.
+Stack:    at System.DateTime..ctor(Int32 year, Int32 month, Int32 day)
+   at PaperAgent.Services.BillingService.GenerateBillAsync(Int32 householdId, Int32 month, Int32 year) in D:\PaperAgent\PaperAgent\Services\BillingService.cs:line 24
+Exception thrown: 'System.NullReferenceException' in System.Private.CoreLib.dll
 
 
 
