@@ -119,11 +119,11 @@ Exception thrown: 'System.NullReferenceException' in System.Private.CoreLib.dll
 ### 1/7/26
 
 Bugs listed:
-delete a publication
-even of 31 or 28, 29 - fixed price
-search households
-disable default pause dates
-add bulk insert of households
+delete a publication<br>
+even of 31 or 28, 29 - fixed price<br>
+search households<br>
+disable default pause dates<br>
+add bulk insert of households<br>
 
 Tried adding publication price per month. Since there is a schema change, uninstalled app and re-ran -> Throws a run-time error. Changed all dependencies. Claude expired did without reference. Need to re-check
 
