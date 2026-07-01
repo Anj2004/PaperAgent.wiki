@@ -116,5 +116,16 @@ Stack:    at System.DateTime..ctor(Int32 year, Int32 month, Int32 day)
    at PaperAgent.Services.BillingService.GenerateBillAsync(Int32 householdId, Int32 month, Int32 year) in D:\PaperAgent\PaperAgent\Services\BillingService.cs:line 24
 Exception thrown: 'System.NullReferenceException' in System.Private.CoreLib.dll
 
+### 1/7/26
+
+Bugs listed:
+delete a publication
+even of 31 or 28, 29 - fixed price
+search households
+disable default pause dates
+add bulk insert of households
+
+Tried adding publication price per month. Since there is a schema change, uninstalled app and re-ran -> Throws a run-time error. Changed all dependencies. Claude expired did without reference. Need to re-check
+
 
 
