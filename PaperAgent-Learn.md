@@ -120,7 +120,7 @@ Exception thrown: 'System.NullReferenceException' in System.Private.CoreLib.dll
 
 Bugs listed:
 delete a publication<br>
-even of 31 or 28, 29 - fixed price<br>
+even of 31 or 28, 29 - fixed price ; we can make if all days delivered then root price<br>
 search households<br>
 disable default pause dates<br>
 add bulk insert of households<br>
