@@ -123,7 +123,9 @@ delete a publication<br>
 even of 31 or 28, 29 - fixed price ; we can make if all days delivered then root price<br>
 search households<br>
 disable default pause dates<br>
+Display success msg upon adding pause<br>
 add bulk insert of households<br>
+Subscriptions label should come on adding subscription only<br>
 
 Tried adding publication price per month. Since there is a schema change, uninstalled app and re-ran -> Throws a run-time error. Changed all dependencies. Claude expired did without reference. Need to re-check
 
