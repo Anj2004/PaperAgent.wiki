@@ -119,11 +119,11 @@ Exception thrown: 'System.NullReferenceException' in System.Private.CoreLib.dll
 ### 1/7/26
 
 Bugs listed:
-delete a publication<br>
-even of 31 or 28, 29 - fixed price ; we can make if all days delivered then root price<br>
+delete a publication<br> - resolved
+even of 31 or 28, 29 - fixed price ; we can make if all days delivered then root price<br> - resolved
 search households<br>
-disable default pause dates<br>
-Display success msg upon adding pause<br>
+disable default pause dates<br> - expected behaviour of that cntrl
+Display success msg upon adding pause<br> - resolved
 add bulk insert of households<br>
 Subscriptions label should come on adding subscription only<br>
 
