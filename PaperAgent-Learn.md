@@ -119,13 +119,13 @@ Exception thrown: 'System.NullReferenceException' in System.Private.CoreLib.dll
 ### 1/7/26
 
 Bugs listed:
-delete a publication<br> - resolved
-even of 31 or 28, 29 - fixed price ; we can make if all days delivered then root price<br> - resolved
+delete a publication - resolved<br> 
+even of 31 or 28, 29 - fixed price ; we can make if all days delivered then root price - resolved<br>
 search households<br>
-disable default pause dates<br> - expected behaviour of that cntrl
-Display success msg upon adding pause<br> - resolved
+disable default pause dates - expected behaviour of that cntrl<br> 
+Display success msg upon adding pause - resolved<br>
 add bulk insert of households<br>
-Subscriptions label should come on adding subscription only<br>
+Subscriptions label should come on adding subscription only- resolved<br>
 
 Tried adding publication price per month. Since there is a schema change, uninstalled app and re-ran -> Throws a run-time error. Changed all dependencies. Claude expired did without reference. Need to re-check
 
