@@ -5,3 +5,5 @@ Had a null reference exception hitting. Forgot to keep new(). Since no initialis
 New Bugs Identified: 
 * dual entry of all households - resolve by restricting view of filtered households conditionally with isVisible
 * bring in the look and feel of a drop down
+* Tried keeping just one collectionview - the one that checks for filtered views, But then no households listing till we try searching for a house. 
+* Makes sense like this - list households as before. Once we click on the search bar, and start typing only the matching ones (along with the delete button) should appear.
