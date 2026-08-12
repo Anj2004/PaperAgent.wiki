@@ -129,5 +129,12 @@ Subscriptions label should come on adding subscription only- resolved<br>
 
 Tried adding publication price per month. Since there is a schema change, uninstalled app and re-ran -> Throws a run-time error. Changed all dependencies. Claude expired did without reference. Need to re-check
 
+### 12/08
+We are adding route based grouping on the households. Similar to the publications page, we are creating a routes page to add the route. The add route button was not working. 
+Things to consider when a button is not working. 
+1) Is the binding context set correctly inside the xaml page and its code behind file (xaml.cs file)
+2) Is the relay command given as Async
+3) Is the page registered inside maui.program.cs as transient or singleton. 
+
 
 
