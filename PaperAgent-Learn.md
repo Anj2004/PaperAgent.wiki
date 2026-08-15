@@ -136,5 +136,10 @@ Things to consider when a button is not working.
 2) Is the relay command given as Async
 3) Is the page registered inside maui.program.cs as transient or singleton. 
 
+### 15/08
+
+Had this issues inside the RoutePage.xaml - 
+1)The delete button for each route had CommandParameter set as Id of the route. Mean while the deleteroute relay command was expecting route as parameter. This caused a mismatch. Now, inside the xaml, we pass the entire route object as paramenter instead of the id alone. 
+2) For the GoToRoute navigation command also, we were passing the entire route object as parameter from the xaml (which was not necessary since GoToRoutes takes no argument - in the householdpage view model.)
 
 
