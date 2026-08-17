@@ -142,4 +142,15 @@ Had this issues inside the RoutePage.xaml -
 1)The delete button for each route had CommandParameter set as Id of the route. Mean while the deleteroute relay command was expecting route as parameter. This caused a mismatch. Now, inside the xaml, we pass the entire route object as paramenter instead of the id alone. 
 2) For the GoToRoute navigation command also, we were passing the entire route object as parameter from the xaml (which was not necessary since GoToRoutes takes no argument - in the householdpage view model.)
 
+### 17/8
+[ObservableProperty] — OnPropertyNameChanged Hook
 
+When we declare an [ObservableProperty], the CommunityToolkit automatically generates a partial method hook that fires every time that property changes. We implement the other half.
+The rule — parameter type always matches the property type: Example as below
+
+[ObservableProperty]
+private Route _selectedRoute;
+
+The toolkit generates a hook with this exact signature:
+
+partial void OnSelectedRouteChanged(Route value);
