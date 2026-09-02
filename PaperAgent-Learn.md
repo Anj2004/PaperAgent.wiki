@@ -156,4 +156,4 @@ The toolkit generates a hook with this exact signature:
 partial void OnSelectedRouteChanged(Route value);
 
 ### 02/9
-To create APK for downloads -> Chnage the environment to release -> In terminal "dotnet publish -f net10.0-android -c Release" ->
+To create APK for downloads -> Chnage the environment to release -> In terminal "dotnet publish -f net10.0-android -c Release" -> Go to the location "D:\PaperAgent\PaperAgent\bin\Release\net10.0-android\publish" to find the signed apk file. Share it with ppl ❤️
