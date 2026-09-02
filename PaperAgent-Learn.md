@@ -154,3 +154,6 @@ private Route _selectedRoute;
 The toolkit generates a hook with this exact signature:
 
 partial void OnSelectedRouteChanged(Route value);
+
+### 02/9
+To create APK for downloads -> Chnage the environment to release -> In terminal "dotnet publish -f net10.0-android -c Release" ->
